@@ -4,8 +4,9 @@ verify_ssl = true
 name = "pypi"
  
 [packages]
-langchain = "==0.0.352"
-langchain-openai = "==0.0.5"
+langchain = "*"
+langchain-core = "*"
+langchain-openai = "*"
 python-dotenv = "*"
  
 [dev-packages]
